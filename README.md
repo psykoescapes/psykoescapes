@@ -36,5 +36,4 @@ Combining mathematical reasoning, computational experimentation and AI-assisted 
 
 - [ORCID](https://orcid.org/0009-0008-0416-1377)
 - [Personal Website](https://psykovsky.com)
-- [Left to Solve](https://lefttosolve.com)
 - [Latest Mathematical Preprint](https://zenodo.org/records/24715155)
